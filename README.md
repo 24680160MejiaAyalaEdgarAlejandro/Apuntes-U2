@@ -1,5 +1,5 @@
 # 📦 Unidad 2: Componentes y Librerías 🚀
-## 📱 Proyecto: Desarrollo Multiplataforma (Web & Android) | Flet & Python
+## 📱 Desarrollo Multiplataforma (Web & Android) | Flet & Python
 
 ---
 
@@ -30,7 +30,13 @@ Para construir software escalable, dividimos el código en tres niveles:
 2. **Paquetes:** Conjuntos de módulos organizados.
 3. **Componentes:** Piezas individuales de la interfaz que nosotros mismos diseñamos para ser reutilizadas.
 
+En el desarrollo de software moderno, la eficiencia no se logra escribiendo todo desde cero, sino organizando el código en unidades lógicas:
 
+Componentes: Es la unidad básica de reutilización. En tu proyecto de Flet, la clase ProductoCard es un componente visual. Un componente encapsula datos (nombre, precio) y comportamiento (clics, diseño) en un solo bloque.
+
+Paquetes: Es una carpeta que contiene varios módulos de Python (archivos .py) y un archivo especial llamado __init__.py. Sirve para organizar funciones relacionadas. Por ejemplo, podrías tener un paquete llamado ui_utils que contenga todos tus componentes.
+
+Librerías (Bibliotecas): Es una colección de paquetes diseñados para resolver un problema general. Flet es una librería porque te da todas las herramientas para hacer interfaces sin que tú tengas que programar cómo se dibuja un botón a nivel de píxeles.
 
 ---
 
@@ -43,6 +49,20 @@ En nuestros proyectos de la Unidad 2, explotamos el poder de las librerías:
 * **`random`:** Utilizada en el juego "Piedra, Papel o Tijera" para generar la respuesta de la CPU.
 * **`os` / `time`:** Para la gestión de recursos del sistema y pausas en la ejecución.
 
+Python es famoso por su filosofía "Batteries Included" (Baterías Incluidas), lo que significa que ya viene con muchas librerías potentes de fábrica. En tus trabajos de la Unidad 2 usamos:
+
+Librerías Estándar (Built-in):
+
+random: Fundamental en tu juego de Piedra, Papel o Tijera. Se usó random.choice() para que la computadora tomara una decisión impredecible, simulando inteligencia.
+
+math: Proporciona funciones matemáticas. En graficación se usa para convertir ángulos a coordenadas para posicionar elementos.
+
+os / pathlib: Crucial para que tus imágenes se vean tanto en Windows como en Android, ya que gestionan las rutas de los archivos de forma inteligente.
+
+Librerías Externas (Frameworks):
+
+flet: No viene con Python por defecto, pero es la columna vertebral de tu proyecto. Permite que el mismo código de main.py genere una página web en Netlify y una App en tu teléfono.
+
 ---
 
 <div align="center">
@@ -54,8 +74,9 @@ A diferencia de un código plano, aquí dividimos el programa en **componentes e
 
 #### A. Componentes No Visuales (Lógica)
 Es el "cerebro" que no ve el usuario. Se encarga de procesar quién gana.
-```python
 # Parte esencial: Lógica de comparación
+
+```
 opciones = ["Piedra", "Papel", "Tijera"]
 cpu = random.choice(opciones)
 
@@ -81,11 +102,11 @@ Son los botones y textos que interactúan con el usuario. En el proyecto usamos 
 </tr>
 </table>
 </div>
+```
 
 <div align="center">
 <h2> 📦 2.4 Creación y Uso de Librerías del Usuario </h2>
 </div>
-```
 
 Para nuestro Proyecto Integrador de Hardware, creamos nuestra propia "librería de componentes" mediante la clase ProductoCard.
 
@@ -104,10 +125,11 @@ class ProductoCard(ft.Container):
             border_radius=15,
             shadow=ft.BoxShadow(blur_radius=10)
         )
+
+```
 <div align="center">
 <h2> 🏁 Conclusión de la Unidad </h2>
 </div>
-```
 
 La Unidad 2 nos permitió entender que no necesitamos escribir código diferente para cada dispositivo. Al dominar la creación de componentes personalizados en Python, logramos llevar una misma idea desde un navegador web hasta un dispositivo Android sin perder la esencia del diseño.
 
@@ -115,8 +137,9 @@ La Unidad 2 nos permitió entender que no necesitamos escribir código diferente
 <h2> 📚 Bibliografía (APA) </h2>
 </div>
 
-Blender Foundation. (2024). Blender 5.0 Reference Manual. https://docs.blender.org/
+### 📚 Bibliografía y Referencias (APA 7ma Edición)
 
-Flet Team. (2024). Python Apps on Android. Flet Guide. https://www.google.com/search?q=https://flet.dev/docs/guides/python-android-apps/
-
-Python Software Foundation. (2024). Random Module Documentation. https://docs.python.org/3/library/random.html
+* **Python Software Foundation.** (2024). *The Python Standard Library: Random and OS modules*. Recuperado de https://docs.python.org/3/library/
+* **Flet Framework.** (2024). *Controls and Component-Based UI in Flet*. Recuperado de https://flet.dev/docs/controls/
+* **Sommerville, I.** (2011). *Ingeniería de Software* (9na ed.). Pearson Educación. (Sección sobre reutilización de componentes).
+* **Van Rossum, G.** (2020). *The Python Language Reference*. Python Software Foundation.
