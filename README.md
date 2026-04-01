@@ -63,9 +63,12 @@ if usuario == cpu:
     resultado = "Empate"
 elif (usuario == "Piedra" and cpu == "Tijera") or ...:
     resultado = "¡Ganaste!"
+```
+
 B. Componentes Visuales (UI)
 Son los botones y textos que interactúan con el usuario. En el proyecto usamos ft.ElevatedButton y ft.Text.
 
+```
 <div align="center">
 <table>
 <tr>
@@ -82,12 +85,13 @@ Son los botones y textos que interactúan con el usuario. En el proyecto usamos 
 <div align="center">
 <h2> 📦 2.4 Creación y Uso de Librerías del Usuario </h2>
 </div>
+```
 
 Para nuestro Proyecto Integrador de Hardware, creamos nuestra propia "librería de componentes" mediante la clase ProductoCard.
 
 Esto nos permitió invocar una tarjeta completa con solo una línea de código, pasando un diccionario como parámetro:
 
-Python
+```
 # Clase reutilizable definida por el usuario
 class ProductoCard(ft.Container):
     def __init__(self, producto):
@@ -103,6 +107,7 @@ class ProductoCard(ft.Container):
 <div align="center">
 <h2> 🏁 Conclusión de la Unidad </h2>
 </div>
+```
 
 La Unidad 2 nos permitió entender que no necesitamos escribir código diferente para cada dispositivo. Al dominar la creación de componentes personalizados en Python, logramos llevar una misma idea desde un navegador web hasta un dispositivo Android sin perder la esencia del diseño.
 
